@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080d18">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:; connect-src 'self' https:;">
+  <title>Brighton AI Studio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">B</div>
+        <div>
+          <p class="eyebrow">BRIGHTON</p>
+          <h1>AI Studio</h1>
+        </div>
+      </div>
+      <span class="mode-pill"><span class="pulse-dot"></span> Demo mode</span>
+    </header>
+
+    <main>
+      <section id="home-view">
+        <div class="welcome">
+          <p class="eyebrow">YOUR CREATIVE WORKSPACE</p>
+          <h2>Make room for<br><span>bright ideas.</span></h2>
+          <p class="subcopy">A simple space to write, learn, plan, and create.</p>
+        </div>
+
+        <div class="notice">
+          <span class="notice-icon" aria-hidden="true">✦</span>
+          <div>
+            <strong>Starter app is ready</strong>
+            <p>Explore the screens below. Real AI generation will be connected in a later setup step.</p>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">YOUR TOOLKIT</p>
+            <h2>Choose a tool</h2>
+          </div>
+          <span class="tool-count">08 TOOLS</span>
+        </div>
+
+        <div class="feature-grid">
+          <button class="feature-card card-chat" data-tool="chat">
+            <span class="feature-icon">✧</span><span class="card-arrow">↗</span>
+            <strong>AI Chat</strong><small>Think it through</small>
+          </button>
+          <button class="feature-card card-writer" data-tool="writer">
+            <span class="feature-icon">✎</span><span class="card-arrow">↗</span>
+            <strong>AI Writer</strong><small>Find your words</small>
+          </button>
+          <button class="feature-card card-image" data-tool="image">
+            <span class="feature-icon">▧</span><span class="card-arrow">↗</span>
+            <strong>AI Image</strong><small>Imagine a visual</small>
+          </button>
+          <button class="feature-card card-video" data-tool="video">
+            <span class="feature-icon">▶</span><span class="card-arrow">↗</span>
+            <strong>AI Video</strong><small>Plan a new story</small>
+          </button>
+          <button class="feature-card card-study" data-tool="study">
+            <span class="feature-icon">⌘</span><span class="card-arrow">↗</span>
+            <strong>AI Study</strong><small>Learn at your pace</small>
+          </button>
+          <button class="feature-card card-translate" data-tool="translator">
+            <span class="feature-icon">文</span><span class="card-arrow">↗</span>
+            <strong>AI Translator</strong><small>Bridge languages</small>
+          </button>
+          <button class="feature-card card-timer" data-tool="timer">
+            <span class="feature-icon">◷</span><span class="card-arrow">↗</span>
+            <strong>AI Timer</strong><small>Focus on one thing</small>
+          </button>
+          <button class="feature-card card-profile" data-tool="profile">
+            <span class="feature-icon">◎</span><span class="card-arrow">↗</span>
+            <strong>My Profile</strong><small>Make it yours</small>
+          </button>
+        </div>
+
+        <section class="bottom-tip">
+          <span class="tip-sparkle">✦</span>
+          <p><strong>A little progress counts.</strong><br>Pick one tool and get started.</p>
+        </section>
+      </section>
+
+      <section id="tool-view" hidden>
+        <button id="back-home" class="back-button"><span aria-hidden="true">←</span> All tools</button>
+        <div class="tool-heading">
+          <div id="tool-icon" class="large-tool-icon">✧</div>
+          <div><p class="eyebrow">BRIGHTON AI STUDIO</p><h2 id="tool-title">AI Chat</h2></div>
+        </div>
+        <div id="tool-content"></div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button class="nav-item active" data-home><span>⌂</span><small>Home</small></button>
+      <button class="nav-item" data-tool="chat"><span>✧</span><small>Chat</small></button>
+      <button class="nav-item" data-tool="timer"><span>◷</span><small>Focus</small></button>
+      <button class="nav-item" data-tool="profile"><span>◎</span><small>Profile</small></button>
+    </nav>
+  </div>
+</body>
+</html>
